@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="header-content">
+    <img src="{{ url_for('static', filename='images/logo.png') }}" alt="Yalova University Logo" class="logo">
+  </div>
+</header>
+
+<main class="container">
+  <section class="upload-card">
+    <img src="{{ url_for('static', filename='images/pulmoAI.png') }}" alt="Upload PPG Signal" class="upload-title">
+
+    <p>Select a PPG file to analyze and detect COPD.</p>
+
+    <!-- Form updated -->
+    <form id="uploadForm">
+      <div class="file-analyze-row">
+        <input type="file" id="ppgFile" name="ppg_file" accept=".csv,.txt,.mat" required>
+        <button type="submit">Analyze</button>
+      </div>
+    </form>
+
+    <div id="result" class="result-box"></div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 Yalova University</p>
+</footer>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
